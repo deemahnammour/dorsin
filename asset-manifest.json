@@ -1,26 +1,26 @@
 {
   "files": {
-    "main.css": "/newpro/static/css/main.7235b8e0.css",
-    "main.js": "/newpro/static/js/main.4ff5b659.js",
-    "static/js/453.56d28039.chunk.js": "/newpro/static/js/453.56d28039.chunk.js",
-    "static/media/let1.jpg": "/newpro/static/media/let1.03c94a50dea45f3988d3.jpg",
-    "static/media/head.png": "/newpro/static/media/head.bf20c4d536db63ec6413.png",
-    "static/media/blog3.jpg": "/newpro/static/media/blog3.95aab393cf79325b2bab.jpg",
-    "static/media/blog2.jpg": "/newpro/static/media/blog2.84b2245d63459442ff07.jpg",
-    "static/media/blog1.jpg": "/newpro/static/media/blog1.fffb065570b078c7ab5a.jpg",
-    "static/media/bannar.jpg": "/newpro/static/media/bannar.9206271a473516539b31.jpg",
-    "static/media/behind3.png": "/newpro/static/media/behind3.d0a40ddb3b9737489301.png",
-    "static/media/behind4.png": "/newpro/static/media/behind4.7703c15503e33e7e3433.png",
-    "static/media/behind1.png": "/newpro/static/media/behind1.a7af8e6b8d4d4797ef2c.png",
-    "static/media/behind2.png": "/newpro/static/media/behind2.4f55b9a6de25a489180d.png",
-    "static/media/online.svg": "/newpro/static/media/online.3a222d0d81af2676d84419e34013ac1c.svg",
-    "index.html": "/newpro/index.html",
-    "main.7235b8e0.css.map": "/newpro/static/css/main.7235b8e0.css.map",
-    "main.4ff5b659.js.map": "/newpro/static/js/main.4ff5b659.js.map",
-    "453.56d28039.chunk.js.map": "/newpro/static/js/453.56d28039.chunk.js.map"
+    "main.css": "/dorsin/static/css/main.712e478a.css",
+    "main.js": "/dorsin/static/js/main.d58147b5.js",
+    "static/js/453.56d28039.chunk.js": "/dorsin/static/js/453.56d28039.chunk.js",
+    "static/media/let1.jpg": "/dorsin/static/media/let1.03c94a50dea45f3988d3.jpg",
+    "static/media/head.png": "/dorsin/static/media/head.bf20c4d536db63ec6413.png",
+    "static/media/blog3.jpg": "/dorsin/static/media/blog3.95aab393cf79325b2bab.jpg",
+    "static/media/blog2.jpg": "/dorsin/static/media/blog2.84b2245d63459442ff07.jpg",
+    "static/media/blog1.jpg": "/dorsin/static/media/blog1.fffb065570b078c7ab5a.jpg",
+    "static/media/bannar.jpg": "/dorsin/static/media/bannar.9206271a473516539b31.jpg",
+    "static/media/behind3.png": "/dorsin/static/media/behind3.d0a40ddb3b9737489301.png",
+    "static/media/behind4.png": "/dorsin/static/media/behind4.7703c15503e33e7e3433.png",
+    "static/media/behind1.png": "/dorsin/static/media/behind1.a7af8e6b8d4d4797ef2c.png",
+    "static/media/behind2.png": "/dorsin/static/media/behind2.4f55b9a6de25a489180d.png",
+    "static/media/online.svg": "/dorsin/static/media/online.3a222d0d81af2676d84419e34013ac1c.svg",
+    "index.html": "/dorsin/index.html",
+    "main.712e478a.css.map": "/dorsin/static/css/main.712e478a.css.map",
+    "main.d58147b5.js.map": "/dorsin/static/js/main.d58147b5.js.map",
+    "453.56d28039.chunk.js.map": "/dorsin/static/js/453.56d28039.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.7235b8e0.css",
-    "static/js/main.4ff5b659.js"
+    "static/css/main.712e478a.css",
+    "static/js/main.d58147b5.js"
   ]
 }
