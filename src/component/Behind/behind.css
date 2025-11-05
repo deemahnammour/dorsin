@@ -1,0 +1,71 @@
+.behind{
+    margin-top:45px;
+    width: 100%;
+    max-width: 100%;
+    text-align: center;
+    height: auto;
+    padding: 25px 0px ;
+    overflow: hidden;
+
+}
+
+.behind .row{
+    margin: 30px 0px;
+}
+
+.behind h2{
+    color:rebeccapurple;
+    font-family: "Edu NSW ACT Foundation";
+    font-weight: bold;
+    font-size: 35px;
+    margin: 8px 0px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.behind p{
+    color: #777;
+    font-size: 16px;
+    line-height: 30px;
+    margin: 20px 0px;
+}
+
+.behind .row .flex{
+    display: block;
+    justify-content: center;
+}
+
+.behind .box{
+    position: relative;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin: 16px 0px;
+    box-sizing: border-box;
+    transition: all .3s ease-in-out;
+}
+
+.behind .box:hover{
+    transform: translateY(-1rem);
+}
+
+.behind .box img{
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+    margin-bottom: 5px;
+}
+
+.behind .box h4{
+    font-size: 18px;
+    color: #000;
+    margin: 5px 0px;
+    font-family: "Edu NSW ACT Foundation";
+    font-weight: bold;
+   
+}
+
+.behind .box span{
+    color:#777;
+    font-size: 16px;
+     
+}

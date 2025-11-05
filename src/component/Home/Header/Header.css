@@ -1,0 +1,79 @@
+header{
+    background: url(../../../assets/head.png) no-repeat center;
+    width: 100%;
+    max-width:100%;
+    height: auto;
+    overflow:hidden;
+    text-align: center;
+}
+
+header .header-overlay{
+    background-color: rgba(77, 36, 111, 0.8);
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    text-align: center;
+    padding: 25px 0px;
+}
+
+header .header-overlay .row{
+    margin: 60px 0px;
+}
+
+header h2{
+    color: white;
+    margin: 35px 0px;
+    font-size: 50px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    font-family: "Edu NSW ACT Foundation";
+}
+
+header p{
+    color: white;
+    font-size: 16px;
+    letter-spacing: 1px;
+    margin: 35px 0px;
+    line-height: 30px;
+}
+
+header form{
+    margin: 25px auto ;
+    background-color: #fff;
+    width: 55%;
+    max-width: 100%;
+    padding: 7px;
+    border-radius: 30px;
+}
+
+header form input{
+    background-color: #fff;
+    outline: none;
+    width: 450px;
+    height: 40px;
+    border-radius: 30px;
+    border:1px solid white;
+    text-align: left;
+    color:black ;
+    font-size: 16px;
+    padding: 7px;
+}
+
+header form button{
+    background:#d13b3b;
+    border: 1px solid #d13b3b;
+    color: white;
+    border-radius: 30px;
+    width: 130px;
+    height: 40px;
+    text-align: center;
+    font-size: 16px;
+    text-transform: capitalize;
+}
+
+header form button:hover{
+  
+    background-color: #c44829;
+    border: 1px solid #fff;
+    transition: .5s;
+}

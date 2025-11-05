@@ -1,0 +1,95 @@
+.blog{
+    margin-top:60px;
+    width: 100%;
+    max-width: 100%;
+    text-align: center;
+    height: auto;
+    padding: 25px 0px ;
+    overflow: hidden;
+}
+
+.blog h2{
+    color:rebeccapurple;
+    font-family: "Edu NSW ACT Foundation";
+    font-weight: bold;
+    font-size: 35px;
+    margin: 8px 0px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.blog p{
+    color: #777;
+    font-size: 15px;
+    line-height: 30px;
+    margin: 20px 0px;
+}
+
+.blog .box{
+    width: 100%;
+    max-width: 100%;
+    background-color: transparent;
+    height: auto;
+    overflow: hidden;
+    text-align: left;
+    margin-top: 20px;
+    box-sizing: border-box;
+    box-shadow:  0 .5rem 1rem rgba(0,0,0,.1);
+    transition: all .3s ease-in-out;
+}
+
+
+.blog .box:hover{
+    transform: translateY(-1rem);
+}
+.blog .box img{
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.blog .box h5{
+    font-size: 16px;
+    color: #949494;
+    text-align: left;
+    padding: 7px;
+    margin-left: 5px;
+}
+
+.blog .box h3{
+    margin-left: 5px;
+    font-size: 20px;
+    color: #373737;
+    text-align: left;
+}
+
+.blog .box p{
+    margin-left: 5px;
+    color: #949494;
+    text-align: left;
+    font-size: 15px;
+}
+
+.blog button{
+    margin-left: 5px;
+    background-color: #fff;
+    color: #fb3e3e;
+    border: 1px solid #fff;
+    box-sizing: border-box;
+    border-radius: 5px;
+    font-size: 20px;
+    text-align: left;
+    text-transform: capitalize;
+    font-family: "Edu NSW ACT Foundation";
+    width: auto;
+    height: 40px;
+    font-weight: bold;
+
+}
+
+
+.blog button:hover{
+   color: #373737;
+    
+}
